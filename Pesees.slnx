@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Tests/">
+    <File Path="TestsSecurite.sql" />
+  </Folder>
   <Project Path="Pesees.Api.Acquisition/Pesees.Api.Acquisition.csproj" />
   <Project Path="Pesees.Api.Consultation/Pesees.Api.Consultation.csproj" />
   <Project Path="Pesees.Console.Consultation/Pesees.Console.Consultation.csproj" />
