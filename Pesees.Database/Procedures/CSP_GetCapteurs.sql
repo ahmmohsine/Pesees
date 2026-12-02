@@ -1,5 +1,11 @@
 ﻿CREATE PROCEDURE [ConsultationSchema].[CSP_GetCapteurs]
-	@All Bit = 0
+	@All BIT = 0
 AS
-Select Id, Code, Libelle FROM Capteur Where Actif = 1 OR @All = 1
-RETURN 0
+BEGIN
+	SET NOCOUNT ON;
+
+	SELECT Id, Code, Libelle, Actif
+	FROM dbo.Capteur
+	WHERE Actif = 1 OR @All = 1
+	ORDER BY Code;
+END
