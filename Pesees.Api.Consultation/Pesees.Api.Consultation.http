@@ -1,0 +1,11 @@
+@Pesees.Api.Consultation_HostAddress = http://localhost:5215
+
+GET {{Pesees.Api.Consultation_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Pesees.Api.Consultation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Pesees.Api.Acquisition/Pesees.Api.Acquisition.csproj" />
+  <Project Path="Pesees.Api.Consultation/Pesees.Api.Consultation.csproj" />
+  <Project Path="Pesees.Console.Consultation/Pesees.Console.Consultation.csproj" />
+  <Project Path="Pesees.Database/Pesees.Database.sqlproj" Id="7c65cf69-99a7-4cd1-8b92-f91ac298bdf6">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="Tools.Database/Tools.Database.csproj" />
+</Solution>

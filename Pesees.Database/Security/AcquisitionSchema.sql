@@ -1,0 +1,2 @@
+﻿CREATE SCHEMA [AcquisitionSchema]
+AUTHORIZATION [dbo]

@@ -1,0 +1,7 @@
+﻿CREATE TABLE [dbo].[Capteur]
+(
+	[Id] INT NOT NULL PRIMARY KEY Identity,
+	Code NVARCHAR(50) NOT NULL,
+	Libelle NVARCHAR(100) NOT NULL,
+	Actif BIT NOT NULL DEFAULT 1
+)
