@@ -4,14 +4,17 @@
 		<TargetFramework>net10.0</TargetFramework>
 		<Nullable>enable</Nullable>
 		<ImplicitUsings>enable</ImplicitUsings>
-	</PropertyGroup>
+	  <UserSecretsId>d11cabdd-9589-4079-94f9-0538ba4e4f9d</UserSecretsId>
+  </PropertyGroup>
 
 	<ItemGroup>
 		<ProjectReference Include="..\Tools.Database\Tools.Database.csproj" />
 	</ItemGroup>
 
 	<ItemGroup>
-		<Folder Include="Controllers\" />
+	  <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.*" />
+	  <PackageReference Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+	  <PackageReference Include="Scalar.AspNetCore" Version="3.4.1" />
 	</ItemGroup>
 
 </Project>
