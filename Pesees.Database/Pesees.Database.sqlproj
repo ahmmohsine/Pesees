@@ -7,7 +7,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectVersion>4.1</ProjectVersion>
     <ProjectGuid>{7c65cf69-99a7-4cd1-8b92-f91ac298bdf6}</ProjectGuid>
-    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql170DatabaseSchemaProvider</DSP>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql150DatabaseSchemaProvider</DSP>
     <OutputType>Database</OutputType>
     <RootPath>
     </RootPath>
@@ -74,8 +74,9 @@
     <Build Include="Security\ConsultationSchema.sql" />
     <Build Include="Security\AcquisitionRole.sql" />
     <Build Include="Security\ConsultationRole.sql" />
-    <Build Include="Security\Permissions.sql" />
+    <Build Include="Security\PermissionAcquisitionSchema.sql" />
     <Build Include="Triggers\TR_Capteur_InsteadOfDelete.sql" />
+    <Build Include="Security\PermissionConsultationSchema.sql" />
   </ItemGroup>
   <ItemGroup>
     <PostDeploy Include="Scripts\Script.PostDeployment.sql" />
